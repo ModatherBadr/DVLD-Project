@@ -1,0 +1,32 @@
+# ===== .NET build outputs =====
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+*.dll
+*.exe
+*.pdb
+*.cache
+
+# ===== Visual Studio =====
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# ===== NuGet =====
+packages/
+*.nupkg
+project.lock.json
+project.fragment.lock.json
+
+# ===== Secrets / config =====
+secrets.json
+appsettings.Development.json
+*.env
+
+# ===== OS =====
+Thumbs.db
+Desktop.ini
+.DS_Store
